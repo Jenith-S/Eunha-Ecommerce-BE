@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Eunha.Applications/Eunha.Applications.csproj" />
+  <Project Path="Eunha.Domain/Eunha.Domain.csproj" />
+  <Project Path="Eunha.Infrastructure/Eunha.Infrastructure.csproj" />
+  <Project Path="Eunha.Webapi/Eunha.Webapi.csproj" />
+</Solution>
