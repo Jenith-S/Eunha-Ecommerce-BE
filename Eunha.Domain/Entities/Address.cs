@@ -12,4 +12,7 @@ namespace Eunha.Domain.Entities
         public string City { get; set; } = "";
         public string PostalCode { get; set; } = "";
     }
+
+
+    //khcjgxjf
 }
