@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Eunha.Applications.DTOs
 {
-    internal class SalesDto
+    public class SalesDto
     {
     }
 }
