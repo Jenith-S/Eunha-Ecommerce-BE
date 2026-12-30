@@ -20,9 +20,4 @@
     <ProjectReference Include="..\Eunha.Domain\Eunha.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Data\" />
-    <Folder Include="Repositories\" />
-  </ItemGroup>
-
 </Project>
